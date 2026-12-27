@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.2.0](https://github.com/mertkayacs/ultramod/compare/v1.1.1...v1.2.0) (2026-12-27)
+
+
+### Features
+
+* **compact:** add /ultra compact and /ultra compact preview ([#108](https://github.com/mertkayacs/ultramod/issues/108)) ([e36c6fb](https://github.com/mertkayacs/ultramod/commit/e36c6fb23db672e79da5c17f091d6d61d8805473))
+* **doctor:** show effective notify and compact thresholds ([#109](https://github.com/mertkayacs/ultramod/issues/109)) ([07455e8](https://github.com/mertkayacs/ultramod/commit/07455e874955ab12c10c9119f43f8730c3c3ea8d))
+* **help:** list every /ultra command with arguments and owning mod ([#106](https://github.com/mertkayacs/ultramod/issues/106)) ([3a04ff4](https://github.com/mertkayacs/ultramod/commit/3a04ff4ace6b9c9d8a947737a19a2224ab27abf7))
+* **receipts:** add /ultra receipts history, detail, and json output ([#110](https://github.com/mertkayacs/ultramod/issues/110)) ([88af0bf](https://github.com/mertkayacs/ultramod/commit/88af0bf02b08df81e938b6ec8436b9173b4c5c25))
+* **sets:** describe each set and list mods with /ultra sets &lt;name&gt; ([#107](https://github.com/mertkayacs/ultramod/issues/107)) ([40ddaf6](https://github.com/mertkayacs/ultramod/commit/40ddaf6f097cb1b697161e32256d5f48d43a19e3))
+
+
+### Bug Fixes
+
+* **doctor:** report failed Claude probes instead of missing/uninstalled ([#90](https://github.com/mertkayacs/ultramod/issues/90)) ([3d456ba](https://github.com/mertkayacs/ultramod/commit/3d456ba98c4c1467f1d6cf9afc969a7f38b6e6f8))
+* **format:** show sub-cent positive costs as &lt;$0.01 ([#103](https://github.com/mertkayacs/ultramod/issues/103)) ([e9d3497](https://github.com/mertkayacs/ultramod/commit/e9d3497ce0a98b1e9dcf2df13dc5ec483a026f8d))
+* **guard:** list secret-path allowances in /ultra allow ([#100](https://github.com/mertkayacs/ultramod/issues/100)) ([abe7b0d](https://github.com/mertkayacs/ultramod/commit/abe7b0db2081d957d32f3e5011288ff5281d2a37))
+* **hud:** load active project set before starting HUD timer ([#93](https://github.com/mertkayacs/ultramod/issues/93)) ([120cf54](https://github.com/mertkayacs/ultramod/commit/120cf5411bdd5644705abbda3918b476d9fc1448))
+* **hud:** turn unknown rate-limit kinds into readable labels ([#101](https://github.com/mertkayacs/ultramod/issues/101)) ([0a8914c](https://github.com/mertkayacs/ultramod/commit/0a8914c00b88307d4bdc87e594ba4e75fc9c2fe2))
+* retry user pin reads after transient failure ([#92](https://github.com/mertkayacs/ultramod/issues/92)) ([b12cfe3](https://github.com/mertkayacs/ultramod/commit/b12cfe3c4e9ddb170e9bb2cf6f31b7d94aebd77d))
+* **secrets:** list allowed paths when the guard is off ([#111](https://github.com/mertkayacs/ultramod/issues/111)) ([7e1a3da](https://github.com/mertkayacs/ultramod/commit/7e1a3da75eb81ec3487b43aca5847e868f8f0a25))
+* **tests:** treat Jest and Vitest snapshot files as test files ([#104](https://github.com/mertkayacs/ultramod/issues/104)) ([1ef37dc](https://github.com/mertkayacs/ultramod/commit/1ef37dcc641f23ce985cf19ced8923e28ca2be94))
+
 ## [1.1.1](https://github.com/mertkayacs/ultramod/compare/v1.1.0...v1.1.1) (2026-12-26)
 
 
